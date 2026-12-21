@@ -1,0 +1,16 @@
+# Python 快取
+__pycache__/
+*.pyc
+
+# 模型與大型輸出
+results/
+*.csv.bak
+reading_baseline.csv
+
+# 憑證與本機設定
+.env
+*.token
+.bash_history
+.bashrc
+.claude/
+.ssh/
